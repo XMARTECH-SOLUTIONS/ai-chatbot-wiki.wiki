@@ -1,1 +1,1 @@
-Welcome to the ai-chatbot-wiki wiki!
+Welcome to our chat application designed to streamline communication between admins and their clients. Our platform is built to enhance customer service and support by offering a seamless chat experience. At SPOKEXMAN, we understand the importance of real-time interaction in business operations. Our application empowers admins to engage directly with clients, providing personalized assistance and addressing inquiries promptly.
