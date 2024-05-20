@@ -1,4 +1,5 @@
 Modules details:
+
 **1. Llama 3**
 Description: Llama 3 is a large language model developed by Meta (formerly Facebook). It is used for natural language processing tasks like text generation, question answering, and language translation.
 Responsibilities: Handling complex NLP tasks by leveraging deep learning techniques.
